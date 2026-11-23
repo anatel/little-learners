@@ -48,7 +48,9 @@ Chrome only installs a real app (full screen, landscape lock) from a secure orig
    ```bash
    DEV_HOST=192.168.1.140 npm run dev:https
    ```
-   `DEV_HOST` lets the dev server accept requests from that address (`allowedDevOrigins`).
+   `DEV_HOST` lets the dev server accept requests from that address (`allowedDevOrigins`). Without it the phone or tablet gets the page's HTML but its JavaScript is blocked, so nothing is interactive.
+
+   Shortcut (macOS): `npm run dev:wifi` does the same and finds the Wi-Fi address itself (`ipconfig getifaddr en0`). To use another address, set it first: `DEV_HOST=192.168.1.50 npm run dev:wifi`.
 7. **Open** `https://192.168.1.140:3000` on the tablet or iPhone. There should be no certificate warning.
    - Android Chrome: menu → "Install app".
    - iPhone Safari: Share → "Add to Home Screen" → keep "Open as web app" on.
