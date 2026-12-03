@@ -38,10 +38,15 @@ To try the app on a tablet or iPhone, follow [HTTPS on the home Wi-Fi](#https-on
 | Where | What goes there |
 | --- | --- |
 | `app/` | Pages and components. |
-| `app/api/<name>/route.ts` | API route handlers (none yet). Keep them thin. |
+| `app/api/<name>/route.ts` | API route handlers. Keep them thin. |
 | `lib/server/` | Server logic in plain TypeScript, with no Next.js imports. |
+| `lib/` (outside `server/`) | Types shared by the API and the pages, e.g. `lib/game.ts`. |
 | `<name>.test.ts(x)` next to the code | A feature's tests. |
 | `__tests__/` | Project-wide checks (scripts, manifest, icons, root styles). |
+
+## Games list
+
+`GET /api/games` returns the platform's games. To add a game, add an entry in `lib/server/games/registry.ts` and put its room item picture in `public/games/`.
 
 ## Landscape and install
 
