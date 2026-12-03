@@ -35,16 +35,16 @@ Show a short plan and wait for the go-ahead:
 
 ### 4. Start
 - Make sure `main` is clean and up to date; ask if it isn't.
-- Create the branch from `main`: `ll-<n>-<short-kebab-name>` (e.g. `ll-5-express-server`).
+- Create the branch from `main`: `ll-<n>-<short-kebab-name>` (e.g. `ll-5-single-nextjs-app`).
 - Move the card to **In Progress**.
 
 ### 5. Build
-- Write the code and its tests together. Follow the existing patterns in `client/` and `server/`.
+- Write the code and its tests together. Put each feature's test next to the code it tests; `__tests__/` is only for project-wide checks. Follow the existing patterns. API routes live in `app/api/` and stay thin; server logic lives in `lib/server/`, without Next.js imports.
 - Keep shared pieces game-agnostic (this is a multi-game platform); game-specific logic stays in the game's own module.
-- Keep the README and `.claude/launch.json` up to date when commands or apps change.
+- Keep the README and `.claude/launch.json` up to date when commands change.
 
 ### 6. Verify
-- Run the tests (and lint / type checks) for every app the change touches. All must pass.
+- Run the tests, lint and type check. All must pass.
 - For UI changes: open the app in the browser preview at tablet landscape size and check it works, including the console for errors. Take a screenshot as evidence.
 - Go through the acceptance criteria one by one and mark each **met** or **not met**, with the evidence (test name, screenshot, command output).
 - Anything not met: fix it, or tell the user why not.
