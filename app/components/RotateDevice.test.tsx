@@ -1,7 +1,7 @@
 import { expect, test, vi } from "vitest";
 import { render, screen } from "@testing-library/react";
-import RotateDevice from "../app/components/RotateDevice";
-import RootLayout from "../app/layout";
+import RotateDevice from "./RotateDevice";
+import RootLayout from "../layout";
 
 // next/font only works inside the Next.js build, so fake it here.
 vi.mock("next/font/google", () => ({
