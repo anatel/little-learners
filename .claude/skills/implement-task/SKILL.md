@@ -35,6 +35,7 @@ Show a short plan and wait for the go-ahead:
 
 ### 4. Start
 - Make sure `main` is clean and up to date; ask if it isn't.
+- **Remind the user to push before starting a new card:** if `main` has commits that aren't on `origin`, say how many and ask whether to push them first. Wait for the answer.
 - Create the branch from `main`: `ll-<n>-<short-kebab-name>` (e.g. `ll-5-single-nextjs-app`).
 - Move the card to **In Progress**.
 
